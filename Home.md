@@ -70,7 +70,7 @@ After the features of this project are completed, I plan to create a nice websit
 The following page can be the home page of the scancode website. The main components to the homepage are:
 
 #### First View:
-
+![home](https://cloud.githubusercontent.com/assets/11356398/26746455/326730c0-480d-11e7-9219-da9334b427ac.png)
 ##### Header:
 
 The homepage starts with a fixed header. On left, there is space for the logo or the name of the website. On the right corner we get the options to LOGIN and SIGNUP.  
@@ -94,9 +94,11 @@ There is a separate line of action when the user chooses a different option.
 The page ends with a footer which will contain the copyright notice and the name of the parent company along with some reference to the important information. 
 
 #### Second view:
-
+![second](https://cloud.githubusercontent.com/assets/11356398/26746456/326845dc-480d-11e7-8000-98d2930f4503.png)
 Now this page will be opened if the user clicks on the scan an URL button. Most of the part will remain same. The only change that will come is in the centre where there will be an input box and label on the left saying: Enter the URL. Finally, there is an option to submit the code. 
 
+#### Third view:
+![upload](https://cloud.githubusercontent.com/assets/11356398/26746454/3266f182-480d-11e7-910a-54d6742b59ed.png)
 This page will be opened when the user clicks on the button saying UPLOAD files from local. Once the user selects the directories and clicks on the submit button, a progress bar will start and files will start uploading to the server.
 
 For the third part, we will add a text editor where the user can enter or paste the code. When the user submits the code, we can add a feature to represent the different part of the code with different colours is a good option. We can represent the author and licence information with some different colours that differentiate it from the other part of the code.
