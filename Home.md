@@ -37,7 +37,7 @@ The starred goals could be carried out if there are no time constraints.
 - [ ] Create POST API endpoint to ScanCode given GitHub or BitBucket or Git URL.
 - [X] Use Celery in the backend.
 - [X] Show the status of the scan while the scanning is going on and scan result when the scan is complete.
-- [X] The scanning can take a lot of time depending on the size of the project so I suggest we should use a Celery queue in the background and let the scan run there. Once the scan is done, we can return the result URL in the API response.
+- [] The scanning can take a lot of time depending on the size of the project so I suggest we should use a Celery queue in the background and let the scan run there. Once the scan is done, we can return the result URL in the API response.
 What celery does here is, once an API request to send a GitHub repo is sent, we will queue the task of scanning that repo in Celery. Then we will return the user with a task URL. The user will have to periodically send a GET request to the task_url to see if the job is finished. Once the job is finished, the response at task_url will change and it will show the URL to fetch scan result.  
  
 ##### Note:
@@ -45,9 +45,9 @@ What celery does here is, once an API request to send a GitHub repo is sent, we 
 At this point, we have two types of return for an API request to scan code. We should go with the Celery based approach because we can’t be sure that ScanCode will always finish in a fraction of second. And stalling the server’s main thread is never a good idea. So the response type of scan requests should be Celery based task_url.
  
 #### Goal 2.5 Write unit tests
-- [ ] Write unit tests for tasks.py
-- [ ] Write unit tests for views.py
-- [ ] Write unit tests for models.py
+- [X] Write unit tests for tasks.py
+- [X] Write unit tests for views.py
+- [X] Write unit tests for models.py
  
 #### Goal 3: Create GitHub integration feature on the server.
  
@@ -67,7 +67,7 @@ After the features of this project are completed, I plan to create a nice websit
 
 ##### SUBTASKS
 
-- [ ] Create the website using Django.
+- [X] Create the website using Django.
 - [ ] Host it on AWS or any other hosting service.
  
 
