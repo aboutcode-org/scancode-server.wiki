@@ -31,6 +31,8 @@ We have then worked on enhancing the server and implementing storage. Now that w
 
 Along with this we have integrated the login and register modules for the users to sign up and login and have managed to build a decent UI for the scancode web app.
 
+Finally we have worked on the Documentation using the help of Sphinx.
+
 
 # Code
 
