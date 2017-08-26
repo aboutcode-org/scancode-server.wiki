@@ -36,7 +36,11 @@ Along with this we have integrated the login and register modules for the users 
 
 ### scancode server
 
-**Project Subpart**: Adding UrlScanAPI. Adding the registration and login module. UI of the web app.
+**Project Subpart**: 
+* Adding UrlScanAPI. 
+* Adding the registration and login module. 
+* UI of the web app. 
+* Integrated Documentation using Sphinx.
 
 **Code Repository**: https://github.com/nexB/scancode-server
 
