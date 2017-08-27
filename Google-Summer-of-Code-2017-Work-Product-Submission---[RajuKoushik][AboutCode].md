@@ -55,4 +55,3 @@ The constant support of our mentor Philippe Ombredanne and the contributions of 
 
 Thanks :)
 
-See http://nexb.com for more.
