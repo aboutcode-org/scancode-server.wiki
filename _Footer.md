@@ -1,1 +1,1 @@
-See http://nexb.com for more.
+See https://github.com/nexB/scancode-server for more.
