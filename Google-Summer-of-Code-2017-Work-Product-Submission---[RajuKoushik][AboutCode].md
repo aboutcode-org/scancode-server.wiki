@@ -51,6 +51,8 @@ Finally we have worked on the Documentation using the help of Sphinx.
 
 ***
 
-The constant support of our mentor Philippe Ombredanne and the contributions of my fellow GSoC partner Ranvir Sing has made it possible to build the scancode server.
+The constant support of our mentor Philippe Ombredanne and the contributions of my fellow GSoC partner Ranvir Singh has made it possible to build the scancode server.
 
 Thanks :)
+
+See http://nexb.com for more.
